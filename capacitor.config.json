@@ -1,0 +1,10 @@
+{
+  "appId": "com.fouramclub.financemanager",
+  "appName": "4Am Club",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f7f5fb",
+    "allowMixedContent": true,
+    "adjustMarginsForEdgeToEdge": "disable"
+  }
+}
